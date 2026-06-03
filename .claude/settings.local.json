@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./venv/Scripts/python.exe -c \"import yaml; d=yaml.safe_load\\(open\\('config.yaml',encoding='utf-8'\\)\\); print\\('OK provider=',d['llm']['provider'],'api_key=repr',repr\\(d['llm']['api_key']\\)\\); print\\('exp=',len\\(d['master_resume']['experience']\\),'projects=',len\\(d['master_resume']['projects']\\),'skills=',len\\(d['master_resume']['skills']\\)\\)\")",
+      "Bash(python -c \"import yaml; d=yaml.safe_load\\(open\\('config.yaml',encoding='utf-8'\\)\\); print\\('OK',d['llm']['provider']\\)\")",
+      "Bash(./venv/Scripts/python.exe main.py --jd job.txt --out applications/acme.docx)",
+      "Bash(./venv/Scripts/python.exe find_jobs.py --query \"AI engineer\" --limit 25 --top 5 --no-tailor)",
+      "Bash(./venv/Scripts/python.exe find_jobs.py --query \"AI automation engineer\" --limit 25 --top 3)",
+      "Bash(./venv/Scripts/python.exe find_jobs.py --query \"AI automation engineer\" --top 3)"
+    ]
+  }
+}

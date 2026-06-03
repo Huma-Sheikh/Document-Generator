@@ -1,0 +1,51 @@
+# Copy this to config.yaml and fill it in. config.yaml is yours; never commit it.
+
+llm:
+  # provider: gemini | groq | hf | ollama
+  provider: gemini
+  # Leave api_key blank to use an environment variable instead (recommended):
+  #   gemini -> GEMINI_API_KEY   (https://aistudio.google.com/apikey)
+  #   groq   -> GROQ_API_KEY     (https://console.groq.com/keys)
+  #   hf     -> HF_TOKEN         (free tier is tiny; testing only)
+  #   ollama -> no key; install ollama + `ollama pull llama3.1:8b`
+  api_key: ""
+  model: ""   # blank = sensible default per provider
+
+# Your real, truthful resume. The engine only re-prioritises and rephrases THIS.
+# It is instructed never to invent employers, dates, degrees, metrics, or skills.
+master_resume:
+  contact:
+    name: "Your Name"
+    location: "Faisalabad, Pakistan"
+    phone: "+92 ..."
+    email: "you@example.com"
+    linkedin: "linkedin.com/in/you"
+    website: ""
+
+  summary: "One paragraph describing who you are professionally."
+
+  skills:
+    - Python
+    - JavaScript
+    - SQL
+    - REST APIs
+    - Docker
+    # ...list everything you actually have; the engine reorders per job
+
+  experience:
+    - company: "Acme Corp"
+      title: "Backend Engineer"
+      dates: "2023 - Present"
+      bullets:
+        - "Built X that did Y, improving Z."
+        - "Owned the A service handling B requests/day."
+    - company: "Startup Inc"
+      title: "Junior Developer"
+      dates: "2021 - 2023"
+      bullets:
+        - "Shipped feature C used by D users."
+
+  education:
+    - degree: "BS Computer Science"
+      institution: "Your University"
+      year: "2021"
